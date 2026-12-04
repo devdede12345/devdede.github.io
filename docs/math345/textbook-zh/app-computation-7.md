@@ -2,12 +2,12 @@
 
 !!! note "译文与来源"
 
-    本页依据 2026 年 11 月 3 日读取的官方 v0.2 源文件制作。数学术语保留英文；原书公式、代码、例题、活动、证明与解答保留。译稿使用机器辅助翻译并进行数学与排版检查，未经原作者审定。原作者：Jacob Denson、Kaitlyn Phillipson、Sebastien Roch。除原书另有注明外，遵循 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。 [阅读英文原文](https://math345-textbook.github.io/appcomp-reductions-axes.html)。
+    本页依据 2026 年 11 月 3 日读取的官方 v0.2 源文件制作。数学术语保留英文；原书公式、代码、例题、活动、证明与解答保留。译稿使用机器辅助翻译并进行数学与排版检查，未经原作者审定。原作者：Jacob Denson、Kaitlyn Phillipson、Sebastien Roch。除原书另有注明外，遵循 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。[阅读英文原文](https://math345-textbook.github.io/appcomp-reductions-axes.html)。
 
 
 <a id="appcomp-reductions-axes"></a>
 
-本节帮助您阅读数组计算中的约简、轴和逐项  scalar   functions 。
+本节帮助你读懂数组计算中的归约（reduction）、axis 以及逐元素的 scalar 函数。
 
 
 ```python
@@ -30,61 +30,61 @@ e = np.exp(S_shifted)
 A = e / e.sum(axis=1, keepdims=True)
 ```
 
-Axes and reductions. 这些命令会折叠所有条目，一次一个  column ，或一次一个  row 。
+**axis 与归约。** 下面这些命令把全部 entry、每个 column 或每个 row 归并成一个值。
 
-## 所有参赛作品
+## 全部 entry
 
 `A.sum()`
 
-Read as. 对所有条目求和。
+**读作**：所有 entry 之和。
 
-Shape/return.A scalar 。
+**Shape/返回值**：一个 scalar。
 
-Used for. 总计。
+**用途**：求总量。
 
-##  Column  总和
+## column 求和
 
 `A.sum(axis=0)`
 
-Read as. 每 column  一笔金额。
+**读作**：每个 column 一个和。
 
-**Shape/return**: 一维数组。
+**Shape/返回值**：一维数组。
 
-Used for. Column 摘要。
+**用途**：按 column 汇总。
 
-##  Row  总和
+## row 求和
 
 `A.sum(axis=1)`
 
-Read as. 每 row  一笔金额。
+**读作**：每个 row 一个和。
 
-**Shape/return**: 一维数组。
+**Shape/返回值**：一维数组。
 
-Used for. Row 摘要。
+**用途**：按 row 汇总。
 
-##  Row 最大
+## row 最大值
 
 `np.max(S, axis=1, keepdims=True)`
 
-Read as.  Row  最大值，并保留减少的  dimension 。
+**读作**：每个 row 的最大值，并保留被归约掉的那一维。
 
-**Shape/return**:  column  形阵列。
+**Shape/返回值**：column 形状的数组。
 
-Used for. 稳定的  softmax  风格代码。
+**用途**：数值稳定的 softmax 类代码。
 
-##  Row  与  shape  相加
+## 保留 shape 的 row 求和
 
 `e.sum(axis=1, keepdims=True)`
 
-Read as. 一个  row  总和，保留减少的  dimension 。
+**读作**：每个 row 的和，并保留被归约掉的那一维。
 
-**Shape/return**:  column  形阵列。
+**Shape/返回值**：column 形状的数组。
 
-Used for.  Row   normalization .
+**用途**：row normalization。
 
-保持减少的  dimension  可使结果与原始数组对齐，以进行  row × row  减法或除法。这就是  softmax  样式示例使用 `keepdims=True` 的原因。
+保留被归约的那一维，可以让结果与原数组对齐，从而逐 row 做减法或除法。这就是 softmax 类例子中使用 `keepdims=True` 的原因。
 
-NumPy 还将许多熟悉的  scalar   functions  逐项应用于数组。
+NumPy 还会把许多熟悉的 scalar 函数逐元素地作用到数组上。
 
 
 ```python
@@ -99,99 +99,97 @@ np.sin(x)       # entry-by-entry sine
 np.cos(x)       # entry-by-entry cosine
 ```
 
-Entrywise functions. 这些命令将相同的  scalar   function  应用于数组的每个条目。
+**逐元素函数。** 下面这些命令把同一个 scalar 函数作用到数组的每个 entry 上。
 
 ## 指数
 
 `np.exp(x)`
 
-Read as. 逐项指数。
+**读作**：逐元素取指数。
 
-**Shape/return**: 一个数组。
+**Shape/返回值**：一个数组。
 
-Used for.  Softmax .
+**用途**：softmax。
 
 ## 对数
 
 `np.log(x)`
 
-Read as. 逐项对数。
+**读作**：逐元素取对数。
 
-**Shape/return**: 一个数组。
+**Shape/返回值**：一个数组。
 
-Used for. 损失和日志 probabilities 。
+**用途**：loss 与对数概率（log probabilities）。
 
 ## 平方根
 
 `np.sqrt(x)`
 
-Read as. 逐项平方根。
+**读作**：逐元素开平方。
 
-**Shape/return**: 一个数组。
+**Shape/返回值**：一个数组。
 
-Used for.  Norms  和音阶。
+**用途**：norm 与缩放因子。
 
 ## 双曲正切
 
 `np.tanh(x)`
 
-Read as. 逐项双曲正切。
+**读作**：逐元素取双曲正切。
 
-**Shape/return**: 一个数组。
+**Shape/返回值**：一个数组。
 
-Used for. Nonlinear 隐藏层。
+**用途**：nonlinear 的 hidden layer。
 
 ## 绝对值
 
 `np.abs(x)`
 
-Read as. 逐项绝对值。
+**读作**：逐元素取绝对值。
 
-**Shape/return**:  shape  与`x` 相同的数组。
+**Shape/返回值**：与 `x` shape 相同的数组。
 
-Used for. 幅度和与符号无关的对齐检查。
+**用途**：大小，以及与符号无关的方向一致性检查。
 
-## 正弦和余弦
+## 正弦与余弦
 
 `np.sin(x)` 和 `np.cos(x)`
 
-Read as. 逐项正弦和余弦，输入以弧度测量。
+**读作**：逐元素取正弦和余弦，输入以弧度计。
 
-**Shape/return**: 与 `x` 具有相同 shape  的数组。
+**Shape/返回值**：与 `x` shape 相同的数组。
 
-Used for. 圆上的采样点。
+**用途**：在圆上采样点。
 
-## 坐标最大值
+## 逐 coordinate 最大值
 
 `np.maximum(z, 0)`
 
-Read as. 将负数替换为 0。
+**读作**：把负的 entry 替换为 0。
 
-**Shape/return**: 返回结果的  shape  与 `z` 相同。
+**Shape/返回值**：与 `z` shape 相同。
 
-Used for. 坐标 ReLU。
+**用途**：逐 coordinate 的 ReLU。
 
-## 累计能量
-
+## 累积能量
 
 ```python
 np.cumsum(s**2) / np.sum(s**2)
 ```
 
-Read as.  singular  值能量平方的累积分数。
+**读作**：singular value 平方（“能量”）的累积占比。
 
-**Output**: 一维数组。
+**输出**：一维数组。
 
-Used for. 选择保留多少个 SVD  项。
+**用途**：决定保留多少个 SVD 项。
 
-这些命令不执行 matrix multiplication 。他们将相同的  scalar   function  应用于数组的每个条目。
+这些命令不做 matrix multiplication，而是把同一个 scalar 函数作用到数组的每个 entry 上。
 
-同样的想法也出现在累积 SVD 能量计算中。
+同样的思路也出现在 SVD 累积能量的计算中。
 
 
 <a id="appcomp-check-axis"></a>
 
-**练习 B.7.1：检查一下自己：轴**
+**练习 B.7.1：自我检查：axis**
 
-对于两个 row 、三个 column 数组`A`，`A.sum(axis=0)`中有多少个条目？ `A.sum(axis=1)` 有多少个？
-
+对于一个 2 个 rows、3 个 columns 的数组 `A`，`A.sum(axis=0)` 有多少个 entry？`A.sum(axis=1)` 又有多少个？

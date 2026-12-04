@@ -2,19 +2,19 @@
 
 !!! note "译文与来源"
 
-    本页依据 2026 年 11 月 3 日读取的官方 v0.2 源文件制作。数学术语保留英文；原书公式、代码、例题、活动、证明与解答保留。译稿使用机器辅助翻译并进行数学与排版检查，未经原作者审定。原作者：Jacob Denson、Kaitlyn Phillipson、Sebastien Roch。除原书另有注明外，遵循 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。 [阅读英文原文](https://math345-textbook.github.io/app-u5-applied-solutions.html)。
+    本页依据 2026 年 11 月 3 日读取的官方 v0.2 源文件制作。数学术语保留英文；原书公式、代码、例题、活动、证明与解答保留。译稿使用机器辅助翻译并进行数学与排版检查，未经原作者审定。原作者：Jacob Denson、Kaitlyn Phillipson、Sebastien Roch。除原书另有注明外，遵循 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。[阅读英文原文](https://math345-textbook.github.io/app-u5-applied-solutions.html)。
 
 
 <a id="app-u5-applied-solutions"></a>
 
-这些解决方案草图对应于第 5 单元末尾的附加应用和计算解释练习。
+下面是第 5 单元末尾补充的应用与计算解读练习的解答提要。
 
 
 <a id="sol-u5-eigenvectors-special-directions"></a>
 
-##  Eigenvectors 为特殊方向
+## 作为特殊方向的 eigenvectors
 
-**Learning outcomes**: 
+**学习目标**：U5-LO1。
 
 我们计算
 
@@ -37,7 +37,7 @@ A\mathbf{v}_1=
           3\mathbf{v}_1.
 $$
 
-所以$\mathbf{v}_1$是 eigenvector 和 eigenvalue $3$。
+所以 $\mathbf{v}_1$ 是对应 eigenvalue $3$ 的 eigenvector。
 
 接下来，
 
@@ -66,16 +66,16 @@ A\mathbf{v}_2=
           2\mathbf{v}_2.
 $$
 
- 所以$\mathbf{v}_2$ 是 eigenvector  与 eigenvalue  $2$。  matrix  地图将 $\mathbf{v}_1$ 方向拉伸 $3$ 倍，将 $\mathbf{v}_2$ 方向拉伸 $2$ 倍。
+所以 $\mathbf{v}_2$ 是对应 eigenvalue $2$ 的 eigenvector。这个 matrix map 把 $\mathbf{v}_1$ 方向拉伸 $3$ 倍，把 $\mathbf{v}_2$ 方向拉伸 $2$ 倍。
 
 
 <a id="sol-u5-diagonalization-matrix-powers"></a>
 
-##  Diagonalization  和  matrix  的幂
+## diagonalization 与 matrix 的幂
 
-**Learning outcomes**: 
+**学习目标**：U5-LO1、U5-LO2。
 
-$P$的 columns 为
+$P$ 的 columns 为
 
 $$
 \mathbf v_1=
@@ -89,15 +89,15 @@ $$
           \end{bmatrix}.
 $$
 
- 直接计算得到
+直接计算得到
 
 $$
 A\mathbf v_1=2\mathbf v_1,\qquad A\mathbf v_2=3\mathbf v_2.
 $$
 
- 因此$P$的 columns 分别为 eigenvectors 、 eigenvalues 、$2$、$3$。
+因此 $P$ 的 columns 是分别对应 eigenvalue $2$ 和 $3$ 的 eigenvectors。
 
-我们有 
+我们有
 
 $$
 P^{-1}=
@@ -107,7 +107,7 @@ P^{-1}=
           \end{bmatrix}.
 $$
 
- 因此 
+因此
 
 $$
 \begin{aligned}
@@ -120,7 +120,7 @@ PDP^{-1}&=
 $$
 
 
-由于$D^k=\operatorname{diag}(2^k,3^k)$、
+由于 $D^k=\operatorname{diag}(2^k,3^k)$，
 
 $$
 \begin{aligned}
@@ -137,7 +137,7 @@ A^k&=PD^kP^{-1} \\
 \end{aligned}
 $$
 
-特别是
+特别地，
 
 $$
 A^4=
@@ -147,16 +147,16 @@ A^4=
           \end{bmatrix}.
 $$
 
- Diagonalization ，将重复的 matrix 动作减少为获取$D$对角线项的幂，然后用$P$和$P^{-1}$更改 coordinates 。
+diagonalization 把反复施加 matrix 的作用，化为对 $D$ 的对角 entry 取幂，再用 $P$ 和 $P^{-1}$ 变换 coordinates。
 
 
 <a id="sol-u5-quadratic-form-definiteness"></a>
 
-##  Quadratic form  和  definiteness 
+## quadratic form 与 definiteness
 
-**Learning outcomes**: 
+**学习目标**：U5-LO4、U5-LO5。
 
-对于列出的三个 vectors 、
+对列出的三个 vectors，
 
 $$
 \begin{bmatrix}
@@ -171,8 +171,6 @@ $$
           =4,
 $$
 
-、
-
 $$
 \begin{bmatrix}
           0\\
@@ -186,7 +184,7 @@ $$
           =1,
 $$
 
- 和 
+以及
 
 $$
 \begin{bmatrix}
@@ -202,7 +200,7 @@ $$
 $$
 
 
-对于一般的  vector  
+对一般的 vector
 
 $$
 \mathbf{h}=
@@ -212,37 +210,37 @@ $$
           \end{bmatrix},
 $$
 
- 
+有
 
 $$
 \mathbf{h}^TH\mathbf{h}=4h_1^2+h_2^2.
 $$
 
- 对于每个非零 $\mathbf{h}$ 都是正数，因此 $H$ 是  positive definite 。如果$H$是 critical point 处的 Hessian ，则 second derivative test 给出 local minimum 。
+它对每个非零 $\mathbf{h}$ 都为正，因此 $H$ 是 positive definite。如果 $H$ 是某个 critical point 处的 Hessian，则 second derivative test 给出 local minimum。
 
 
 <a id="sol-u5-hessian-eigenvalue-classification"></a>
 
-##  Hessian   eigenvalue 分类
+## 用 Hessian eigenvalues 分类
 
-**Learning outcomes**: 
+**学习目标**：U5-LO5。
 
-如果 Hessian  eigenvalues 是$3,5$，则 Hessian 是 positive definite ，所以 critical point 是 local minimum 。
+如果 Hessian eigenvalues 是 $3,5$，则 Hessian 是 positive definite，所以该 critical point 是 local minimum。
 
-如果 Hessian  eigenvalues 是$-2,-7$，则 Hessian 是 negative definite ，所以 critical point 是 local maximum 。
+如果 Hessian eigenvalues 是 $-2,-7$，则 Hessian 是 negative definite，所以该 critical point 是 local maximum。
 
-如果 Hessian  eigenvalues 是$4,-1$，则 Hessian 是 indefinite ，所以 critical point 是 saddle point 。
+如果 Hessian eigenvalues 是 $4,-1$，则 Hessian 是 indefinite，所以该 critical point 是 saddle point。
 
-如果  Hessian   eigenvalues  为 $0,2$，则测试不确定。零  eigenvalue  意味着quadratic approximation具有平坦方向，因此仅二阶项并不能决定局部行为。
+如果 Hessian eigenvalues 是 $0,2$，则检验无法下结论。零 eigenvalue 意味着 quadratic approximation 有一个平坦方向，因此仅靠二阶项不能确定局部行为。
 
 
 <a id="sol-u5-least-squares-from-gradients"></a>
 
-##  Least squares  来自梯度
+## 从 gradient 得到 least squares
 
-**Learning outcomes**: 
+**学习目标**：U5-LO6、U4-LO4。
 
-我们计算 
+我们计算
 
 $$
 A^TA=
@@ -258,13 +256,13 @@ A^TA=
           \end{bmatrix}.
 $$
 
-  normal equations  是 
+normal equations 为
 
 $$
 A^TA\hat{\mathbf{x}}=A^T\mathbf{b},
 $$
 
- 或 
+即
 
 $$
 \begin{bmatrix}
@@ -280,7 +278,7 @@ $$
 $$
 
 
-求解得到 
+解得
 
 $$
 \hat{\mathbf{x}}=
@@ -290,7 +288,7 @@ $$
           \end{bmatrix}.
 $$
 
- 然后 
+于是
 
 $$
 A\hat{\mathbf{x}}=
@@ -301,7 +299,7 @@ A\hat{\mathbf{x}}=
           \end{bmatrix},
 $$
 
-因此  residual  是 
+因此 residual 为
 
 $$
 \mathbf{r}
@@ -315,7 +313,7 @@ $$
           \end{bmatrix}.
 $$
 
- 最后，
+最后，
 
 $$
 A^T\mathbf{r}
@@ -326,53 +324,19 @@ A^T\mathbf{r}
           \end{bmatrix}.
 $$
 
- 这是单元 4 中的  residual - orthogonality  条件和单元 5 中的  gradient -0 条件。
+这既是第 4 单元中的 residual orthogonality 条件，也是第 5 单元中的 gradient 为零条件。
 
 
 <a id="sol-u5-residual-orthogonality-code"></a>
 
-## 代码中的 Residual  orthogonality 
+## 代码中的 residual orthogonality
 
-**Learning outcomes**: 
+**学习目标**：U5-LO6、U4-LO4。
 
- vector  `xhat` 是 least-squares   coefficient vector 。  vector  `r` 是 residual  
+vector `xhat` 是 least-squares coefficient vector。vector `r` 是 residual
 
 $$
 \mathbf{r}=\mathbf{b}-A\hat{\mathbf{x}}.
 $$
 
- 表达式`A.T @ r` 检查 residual  是否是 orthogonal  到$A$ 的 columns 。即使`r`不接近于零，它也可以接近于零。第 4 单元使用此  residual - orthogonality  条件导出  normal equations 。单元 5 通过将 $\|A\mathbf{x}-\mathbf{b}\|^2$ 的  gradient  设置为零来获得相同的方程。
-
-
-<a id="sol-u5-fixed-hidden-layer-design-matrix"></a>
-
-## 固定- feature  design matrix 
-
-**Learning outcomes**: 
-
-对于$t=-1,0,1$， design matrix 是
-
-$$
-A=
-          \begin{bmatrix}
-          1&\tanh(-1)&\tanh(-2)&\tanh(0)\\
-          1&\tanh(0)&\tanh(-1)&\tanh(1)\\
-          1&\tanh(1)&\tanh(0)&\tanh(2)
-          \end{bmatrix}.
-$$
-
-训练好的 vector 是
-
-$$
-\mathbf{c}=
-          \begin{bmatrix}
-          c_0\\
-          c_1\\
-          c_2\\
-          c_3
-          \end{bmatrix}.
-$$
-
-
-这是一个 least-squares 问题，因为预测 vector 是$A\mathbf{c}$，并且训练选择$\mathbf{c}$，以便$A\mathbf{c}$接近$\mathbf{y}$。该模型不是  linear  作为 $t$ 的  function ，因为它包含 $\tanh(t)$、$\tanh(t-1)$ 和 $\tanh(t+1)$。  linear 相当于$\mathbf{c}$的 function ，这就是 least squares 适用的原因。
-
+表达式 `A.T @ r` 检查 residual 是否与 $A$ 的各个 column orthogonal。即使 `r` 本身不接近零，`A.T @ r` 也可以接近零。第 4 单元用这个 residual orthogonality 条件推导出 normal equations；第 5 单元则通过令 $\|A\mathbf{x}-\mathbf{b}\|^2$ 的 gradient 为零得到同样的方程。

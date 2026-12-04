@@ -2,12 +2,12 @@
 
 !!! note "译文与来源"
 
-    本页依据 2026 年 11 月 3 日读取的官方 v0.2 源文件制作。数学术语保留英文；原书公式、代码、例题、活动、证明与解答保留。译稿使用机器辅助翻译并进行数学与排版检查，未经原作者审定。原作者：Jacob Denson、Kaitlyn Phillipson、Sebastien Roch。除原书另有注明外，遵循 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。 [阅读英文原文](https://math345-textbook.github.io/appcomp-array-constructors.html)。
+    本页依据 2026 年 11 月 3 日读取的官方 v0.2 源文件制作。数学术语保留英文；原书公式、代码、例题、活动、证明与解答保留。译稿使用机器辅助翻译并进行数学与排版检查，未经原作者审定。原作者：Jacob Denson、Kaitlyn Phillipson、Sebastien Roch。除原书另有注明外，遵循 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。[阅读英文原文](https://math345-textbook.github.io/appcomp-array-constructors.html)。
 
 
 <a id="appcomp-array-constructors"></a>
 
-本节帮助您阅读创建标准数组、标识 matrices 、示例网格和设计 matrices 的代码。
+本节帮助你读懂创建标准数组、identity matrix、采样网格和 design matrix 的代码。
 
 
 ```python
@@ -42,164 +42,160 @@ points = np.vstack([xx.ravel(), yy.ravel()]).T
 mask = np.triu(np.ones_like(S), k=1).astype(bool)
 ```
 
-## 个 vector 
+## 全 1 vector
 
 `np.ones(4)`
 
-Read as.  vector  个。
+**读作**：由 1 组成的 vector。
 
-**Shape/return**:  Shape  `(4,)`.
+**Shape/返回值**：shape `(4,)`。
 
-Used for. 简单的测试数据。
+**用途**：简单的测试数据。
 
-## 配套的
+## 同形全 1
 
 `np.ones_like(t)`
 
-Read as. 与`t` 相同的 shape 。
+**读作**：与 `t` shape 相同、entry 全为 1 的数组。
 
-**Shape/return**: 返回结果的  shape  与 `t` 相同。
+**Shape/返回值**：与 `t` shape 相同。
 
-Used for.常数 feature  column 。
+**用途**：常数 feature column。
 
-## 匹配常量数组
+## 同形常数数组
 
 `np.full_like(t, value)`
 
-Read as. 使用一个值用与 `t` 相同的  shape  填充数组。
+**读作**：构造与 `t` shape 相同、所有 entry 都等于同一个值的数组。
 
-**Shape/return**: 返回结果的  shape  与 `t` 相同。
+**Shape/返回值**：与 `t` shape 相同。
 
-Used for. 基线数组和绘图助手。
+**用途**：基准数组与绘图辅助。
 
-## 零阵列
+## 零数组
 
 `np.zeros((m, n))`
 
-Read as. $m\times n$ 零数组。
+**读作**：$m\times n$ 的零数组。
 
-**Shape/return**:  Shape  `(m, n)`.
+**Shape/返回值**：shape `(m, n)`。
 
-Used for. 占位符和测试数据。
+**用途**：占位与测试数据。
 
-##  Identity matrix 
+## identity matrix
 
 `np.eye(n)`
 
-Read as. identity matrix 。
+**读作**：identity matrix。
 
-**Shape/return**:  Shape  `(n, n)`.
+**Shape/返回值**：shape `(n, n)`。
 
-Used for. 逆运算和  rank  检查。
+**用途**：inverse 与 rank 检查。
 
-##  Column 堆栈
+## 按 column 堆叠
 
 `np.column_stack([...])`
 
-Read as. 将多个一维数组并排放置为 columns 。
+**读作**：把若干一维数组并排放成 columns。
 
-**Shape/return**: 二维数组。
+**Shape/返回值**：二维数组。
 
-Used for. 设计 matrices   least-squares  模型。
+**用途**：least-squares 模型的 design matrix。
 
-##  Affine  多项式  design matrix 
-
+## affine 多项式的 design matrix
 
 ```python
 A = np.column_stack([np.ones_like(xs), xs])
 ```
 
-Read as. 将采样常数 feature 和采样$x$- feature 放入 columns 。
+**读作**：把采样的常数 feature 和采样的 $x$ feature 放成 columns。
 
-**Shape/return**: 两个- column   design matrix 。
+**Shape/返回值**：两个 columns 的 design matrix。
 
-Used for. 采样 least-squares  线拟合。
+**用途**：采样数据的 least-squares 直线拟合。
 
-## 二次多项式  design matrix 
-
+## 二次多项式的 design matrix
 
 ```python
 A2 = np.column_stack([np.ones_like(xs), xs, xs**2])
 ```
 
-Read as. 将采样的$1$、$x$、$x^2$  features  放入 columns 。
+**读作**：把采样的 $1$、$x$、$x^2$ 三个 features 放成 columns。
 
-**Shape/return**: 一个三- column  design matrix 。
+**Shape/返回值**：三个 columns 的 design matrix。
 
-Used for. 采样 least-squares  二次拟合。
+**用途**：采样数据的 least-squares 二次拟合。
 
-## 采样平面 design matrix 
-
+## 采样平面的 design matrix
 
 ```python
 A = np.column_stack([np.ones_like(xx), xx, yy])
 ```
 
-Read as. 将采样的$1$、$x$、$y$  features  放入 columns 。
+**读作**：把采样的 $1$、$x$、$y$ 三个 features 放成 columns。
 
-**Shape/return**: 一个三- column  design matrix 。
+**Shape/返回值**：三个 columns 的 design matrix。
 
-Used for. 采样最佳拟合平面。
+**用途**：采样数据的最佳拟合平面。
 
-##  Diagonal matrix 
+## diagonal matrix
 
 `np.diag(s)`
 
-Read as. 构建一个  diagonal matrix ，对角线上的条目为 `s`。
+**读作**：构造对角 entry 为 `s` 的 diagonal matrix。
 
-当 `s` 是一维时，**Shape/return**: A  square matrix 。
+**Shape/返回值**：当 `s` 是一维数组时，得到一个 square matrix。
 
-Used for.  SVD  因子  matrices  和  PCA  分数检查。
+**用途**：SVD 的因子 matrix 与 PCA score 检查。
 
-## 样本网格
+## 采样网格
 
 `np.linspace(a, b, N)`
 
-Read as. 均匀分布的样本点。
+**读作**：等距分布的采样点。
 
-**Shape/return**: 一维数组。
+**Shape/返回值**：一维数组。
 
-Used for. 绘制和采样网格。
+**用途**：绘图与采样网格。
 
-## 二变量样本网格
+## 二元采样网格
 
 `np.meshgrid(grid, grid)`
 
-Read as. 为所有网格值对构建  coordinate  数组。
+**读作**：为所有网格取值组合构造 coordinate 数组。
 
-**Shape/return**: 两个数组，分别代表矩形网格上的 $x$- 和 $y$- coordinates 。
+**Shape/返回值**：两个数组，分别是矩形网格上的 $x$ coordinate 和 $y$ coordinate。
 
-Used for. 在网格上对二变量  function  进行采样。
+**用途**：在网格上对二元 function 采样。
 
-## 垂直堆叠
+## 竖直堆叠
 
 `np.vstack([a, b])`
 
-Read as. 将数组堆叠为  rows 。
+**读作**：把数组作为 rows 堆叠起来。
 
-**Shape/return**: 二维数组。
+**Shape/返回值**：二维数组。
 
-Used for. 将采样的 coordinates 转为点表。
+**用途**：把采样的 coordinates 整理成点表。
 
 ## 展平网格
 
 `X.ravel()`
 
-Read as. 列出一维数组中`X` 的所有条目。
+**读作**：把 `X` 的所有 entry 排成一个一维数组。
 
-**Shape/return**: 一维数组。
+**Shape/返回值**：一维数组。
 
-Used for. 将网格 coordinates 转变为样本点 columns 。
+**用途**：把网格 coordinates 变成样本点的 columns。
 
-##  Attention   mask 
+## attention mask
 
 `np.triu(np.ones_like(S), k=1).astype(bool)`
 
-Read as. 可选的  attention   mask  模式。
+**读作**：可选的 attention mask 写法。
 
-**Shape/return**: 布尔数组。
+**Shape/返回值**：Boolean 数组。
 
-Used for. 可选 attention  代码。
+**用途**：可选的 attention 代码。
 
- least squares 中的设计 matrices 经常使用`np.column_stack`为每个 feature 构建一个 column 。  attention - mask  模式是可选的，并在附录 [布尔掩码、复制和  Attention  助手](app-computation-13.md#appcomp-attention-helpers) 中进行了解释。
-
+least squares 中的 design matrix 常用 `np.column_stack` 构造，每个 feature 对应一个 column。attention mask 的写法是可选内容，在 [Boolean masks、复制与 attention 辅助函数](app-computation-13.md#appcomp-attention-helpers) 中解释。

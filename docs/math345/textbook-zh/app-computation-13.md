@@ -2,12 +2,12 @@
 
 !!! note "译文与来源"
 
-    本页依据 2026 年 11 月 3 日读取的官方 v0.2 源文件制作。数学术语保留英文；原书公式、代码、例题、活动、证明与解答保留。译稿使用机器辅助翻译并进行数学与排版检查，未经原作者审定。原作者：Jacob Denson、Kaitlyn Phillipson、Sebastien Roch。除原书另有注明外，遵循 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。 [阅读英文原文](https://math345-textbook.github.io/appcomp-attention-helpers.html)。
+    本页依据 2026 年 11 月 3 日读取的官方 v0.2 源文件制作。数学术语保留英文；原书公式、代码、例题、活动、证明与解答保留。译稿使用机器辅助翻译并进行数学与排版检查，未经原作者审定。原作者：Jacob Denson、Kaitlyn Phillipson、Sebastien Roch。除原书另有注明外，遵循 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。[阅读英文原文](https://math345-textbook.github.io/appcomp-attention-helpers.html)。
 
 
 <a id="appcomp-attention-helpers"></a>
 
-此可选部分可帮助您阅读可选  attention  材料中使用的数组操作代码。
+这一节是可选内容，帮助你读懂可选 attention 材料中处理数组的代码。
 
 
 ```python
@@ -34,97 +34,96 @@ def softmax_rows(S):
 grad_W = np.outer(g, h)
 ```
 
-## 配套的
+## 同形全 1
 
 `np.ones_like(S)`
 
-Read as. 与`S` 相同的 shape 。
+**读作**：与 `S` shape 相同、entry 全为 1 的数组。
 
-**Shape/return**: 一个数组。
+**Shape/返回值**：一个数组。
 
-Used for. Mask 施工。
+**用途**：构造 mask。
 
 ## 上三角
 
 `np.triu(..., k=1)`
 
-Read as. 对角线上方的条目。
+**读作**：对角线以上的 entry。
 
-**Shape/return**: 一个数组。
+**Shape/返回值**：一个数组。
 
-Used for.  Causal mask .
+**用途**：causal mask。
 
-## 布尔转换
+## Boolean 转换
 
 `.astype(bool)`
 
-Read as. 转换为`True`/`False`。
+**读作**：转换为 `True`/`False`。
 
-**Shape/return**: 布尔数组。
+**Shape/返回值**：Boolean 数组。
 
-Used for.  Mask  索引。
+**用途**：mask 索引。
 
 ## 独立副本
 
 `S.copy()`
 
-Read as. 制作一份独立副本。
+**读作**：生成一个独立的副本。
 
-**Shape/return**: 一个数组。
+**Shape/返回值**：一个数组。
 
-Used for. 安全修改。
+**用途**：安全地修改数据。
 
-##  Mask  作业
+## mask 赋值
 
 `S_masked[mask] = -1e9`
 
-Read as. 更改选定的条目。
+**读作**：修改选中的 entry。
 
-**Shape/return**: 修改后的数组。
+**Shape/返回值**：修改后的数组。
 
-Used for. 蒙面 attention  分数。
+**用途**：被 mask 的 attention score。
 
-##  Row 最大
+## row 最大值
 
 `np.max(S, axis=1, keepdims=True)`
 
-Read as.  Row  最大。
+**读作**：每个 row 的最大值。
 
-**Shape/return**:  column  形阵列。
+**Shape/返回值**：column 形状的数组。
 
-Used for.稳定 softmax 。
+**用途**：数值稳定的 softmax。
 
 ## 指数
 
 `np.exp(S_shifted)`
 
-Read as. 逐项指数。
+**读作**：逐元素取指数。
 
-**Shape/return**: 一个数组。
+**Shape/返回值**：一个数组。
 
-Used for.  Softmax .
+**用途**：softmax。
 
-##  Row   normalization 
+## row normalization
 
 `e / e.sum(axis=1, keepdims=True)`
 
-Read as.  Row   normalization .
+**读作**：row normalization。
 
-**Shape/return**: 与  row  相加为 1 的数组。
+**Shape/返回值**：每个 row 之和为 1 的数组。
 
-Used for. Attention 权重。
+**用途**：attention weight。
 
-##  Outer product 
+## outer product
 
 `np.outer(g, h)`
 
-Read as.  Outer product .
+**读作**：outer product。
 
-Shape/return.A matrix 。
+**Shape/返回值**：一个 matrix。
 
-Used for. Rank -一次更新。
+**用途**：rank 为 1 的更新。
 
-**注意：大负  mask  值是数字占位符**
+**注意：很大的负 mask 值只是一个数值占位**
 
-值 `-1e9` 是可选  attention  代码中非常大的负分数的数值替代。
-
+在可选的 attention 代码中，`-1e9` 是用数值来代替“非常大的负 score”。

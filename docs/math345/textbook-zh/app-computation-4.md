@@ -2,12 +2,12 @@
 
 !!! note "译文与来源"
 
-    本页依据 2026 年 11 月 3 日读取的官方 v0.2 源文件制作。数学术语保留英文；原书公式、代码、例题、活动、证明与解答保留。译稿使用机器辅助翻译并进行数学与排版检查，未经原作者审定。原作者：Jacob Denson、Kaitlyn Phillipson、Sebastien Roch。除原书另有注明外，遵循 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。 [阅读英文原文](https://math345-textbook.github.io/appcomp-elementwise-vs-linear-algebra.html)。
+    本页依据 2026 年 11 月 3 日读取的官方 v0.2 源文件制作。数学术语保留英文；原书公式、代码、例题、活动、证明与解答保留。译稿使用机器辅助翻译并进行数学与排版检查，未经原作者审定。原作者：Jacob Denson、Kaitlyn Phillipson、Sebastien Roch。除原书另有注明外，遵循 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。[阅读英文原文](https://math345-textbook.github.io/appcomp-elementwise-vs-linear-algebra.html)。
 
 
 <a id="appcomp-elementwise-vs-linear-algebra"></a>
 
-本节帮助您了解逐项算术和  linear  代数运算之间的区别。
+本节帮助你区分逐元素运算和 linear algebra 运算。
 
 
 ```python
@@ -34,63 +34,63 @@ A.T @ u
 
 | 代码模式 | 读作 |
 |---|---|
-| `u * v` | 逐项产品 |
-| `u @ v` |  dot product  |
-| `A @ u` |  matrix-vector product  |
-| `A @ B` |  matrix product  |
+| `u * v` | 逐元素乘积 |
+| `u @ v` | dot product |
+| `A @ u` | matrix-vector product |
+| `A @ B` | matrix product |
 
-##  Vector 算术
+## vector 算术
 
 `u + v`, `2 * u`, `u**2`
 
-Read as. Vector 总和、 scalar 倍数以及逐项平方。
+**读作**：vector 的和、scalar 倍数以及逐元素平方。
 
-**Shape/return**:  Vectors  与匹配的  shape 。
+**Shape/返回值**：shape 相同的 vector。
 
-Used for.  Vector  算术和坐标运算。
+**用途**：vector 算术与逐 coordinate 运算。
 
-##  Transpose 
+## transpose
 
 `A.T`
 
-Read as. `A` 的 transpose 。
+**读作**：`A` 的 transpose。
 
-**Shape/return**: A  matrix ，其中  rows  和  columns  交换。
+**Shape/返回值**：rows 和 columns 互换后的 matrix。
 
-Used for.  Residual  检查并 shape  更改。
+**用途**：residual 检查与改变 shape。
 
-##  Quadratic form 
+## quadratic form
 
 `h @ H @ h`
 
-Read as. scalar $\mathbf h^T H\mathbf h$。
+**读作**：scalar $\mathbf h^T H\mathbf h$。
 
-Shape/return.A scalar 。
+**Shape/返回值**：一个 scalar。
 
-Used for.  Hessian   quadratic forms  以及  Taylor polynomial  的二次部分。
+**用途**：Hessian 的 quadratic form，以及 Taylor polynomial 的二次部分。
 
-**Watch for**: NumPy 从左到右计算此值，但对于一维 `h`，这读作 $\mathbf h^T H\mathbf h$。
+**注意**：NumPy 从左到右计算这个表达式；当 `h` 是一维数组时，它读作 $\mathbf h^T H\mathbf h$。
 
-## 采样多项式  features 
+## 采样的多项式 features
 
 `xs**2`, `xs**3`, `xx*yy`
 
-Read as. 采样 coordinate  数组的逐项幂或乘积。
+**读作**：采样 coordinate 数组的逐元素幂或乘积。
 
-**Shape/return**: 与采样输入数组具有相同 shape  的数组。
+**Shape/返回值**：与采样输入数组 shape 相同的数组。
 
-设计 matrices 中的Used for.多项式 feature  columns 。
+**用途**：design matrix 中的多项式 feature column。
 
-**注意：逐项乘法不是  matrix multiplication **
+**注意：逐元素乘法不是 matrix multiplication**
 
-符号`*`是逐项乘法。符号`@`是 dot product 、 matrix-vector product 或 matrix - matrix product 。
+符号 `*` 表示逐元素乘法。符号 `@` 表示 dot product、matrix-vector product 或 matrix-matrix product。
 
-单元 1 使用 `u @ v`、`K @ q`、`alpha @ V` 和 `Y = A @ X`。这些是  linear  代数运算，而不是逐项乘法。
+第 1 单元使用了 `u @ v`、`K @ q`、`alpha @ V` 和 `Y = A @ X`。这些都是 linear algebra 运算，而不是逐元素乘法。
 
 
 <a id="appcomp-check-star-at"></a>
 
-**练习 B.4.1：检查一下自己：`*` 与 `@`**
+**练习 B.4.1：自我检查：`*` 与 `@`**
 
-设`u = np.array([1, 2])`和`v = np.array([3, 4])`。哪个表达式计算  dot product 、`u * v` 或 `u @ v`？另一个表达式计算什么？
+设 `u = np.array([1, 2])`，`v = np.array([3, 4])`。`u * v` 和 `u @ v` 中，哪个计算的是 dot product？另一个计算的是什么？
 

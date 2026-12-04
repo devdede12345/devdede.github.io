@@ -171,7 +171,7 @@ nav:
               - "5.2 symmetric matrices 与 orthogonal diagonalization": math345/textbook-zh/5-2.md
               - "5.3 quadratic forms 与 definiteness": math345/textbook-zh/5-3.md
               - "5.4 Hessian 与 second derivative test": math345/textbook-zh/5-4.md
-              - "5.5 重新理解 least squares": math345/textbook-zh/5-5.md
+              - "5.5 （选学）重新理解 least squares：两种视角": math345/textbook-zh/5-5.md
               - "5.6 代码回顾": math345/textbook-zh/5-6.md
               - "5.7 练习": math345/textbook-zh/5-7.md
               - "5.8 本章要点": math345/textbook-zh/5-8.md

@@ -2,12 +2,12 @@
 
 !!! note "译文与来源"
 
-    本页依据 2026 年 11 月 3 日读取的官方 v0.2 源文件制作。数学术语保留英文；原书公式、代码、例题、活动、证明与解答保留。译稿使用机器辅助翻译并进行数学与排版检查，未经原作者审定。原作者：Jacob Denson、Kaitlyn Phillipson、Sebastien Roch。除原书另有注明外，遵循 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。 [阅读英文原文](https://math345-textbook.github.io/appcomp-python-patterns.html)。
+    本页依据 2026 年 11 月 3 日读取的官方 v0.2 源文件制作。数学术语保留英文；原书公式、代码、例题、活动、证明与解答保留。译稿使用机器辅助翻译并进行数学与排版检查，未经原作者审定。原作者：Jacob Denson、Kaitlyn Phillipson、Sebastien Roch。除原书另有注明外，遵循 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。[阅读英文原文](https://math345-textbook.github.io/appcomp-python-patterns.html)。
 
 
 <a id="appcomp-python-patterns"></a>
 
-本节帮助您阅读支持实验室中重复数学计算的小型 Python 模式。
+本节帮助你读懂 lab 中用来支撑重复数学计算的一些 Python 小写法。
 
 
 ```python
@@ -29,87 +29,86 @@ for k in range(num_steps):
 results = {alpha: run_gd(alpha) for alpha in [0.05, 0.2, 1.05]}
 ```
 
-## 帮手 function 
+## 辅助函数
 
 `def cosim(u, v):`
 
-Read as. 定义一个助手 function 。
+**读作**：定义一个辅助函数。
 
-Shape/return.A function 。
+**Shape/返回值**：一个函数。
 
-Used for. 重复计算。
+**用途**：重复计算。
 
-##  Function 输出
+## 函数的输出
 
 `return ...`
 
-Read as.  function  的输出。
+**读作**：函数的输出。
 
-**Shape/return**: 一个值。
+**Shape/返回值**：一个值。
 
-Used for. 帮手 functions 。
+**用途**：辅助函数。
 
 ## 空列表
 
 `losses = []`
 
-Read as. 一个空列表。
+**读作**：一个空列表。
 
-**Shape/return**: 一个列表。
+**Shape/返回值**：一个列表。
 
-Used for. 记录值。
+**用途**：记录数值。
 
 ## 重复循环
 
 `for k in range(num_steps):`
 
-Read as. 重复缩进的命令。
+**读作**：重复执行缩进的命令。
 
-**Shape/return**: 重复命令。
+**Shape/返回值**：重复执行的命令。
 
-Used for. 迭代算法。
+**用途**：迭代算法。
 
-## 附加值
+## 追加数值
 
 `losses.append(...)`
 
-Read as. 添加一个记录值。
+**读作**：添加一个记录值。
 
-**Shape/return**: 修改后的列表。
+**Shape/返回值**：修改后的列表。
 
-Used for. 训练或血统历史。
+**用途**：训练或下降过程的历史记录。
 
-## 普通号码
+## 普通数字
 
 `float(...)`
 
-Read as. 转换为普通数字。
+**读作**：转换为普通数字。
 
-Shape/return.A scalar 。
+**Shape/返回值**：一个 scalar。
 
-Used for. 更干净的输出。
+**用途**：输出更整洁。
 
-## 字典理解
+## 字典推导式
 
 `{alpha: run_gd(alpha) for ...}`
 
-Read as. 通过重复计算构建字典。
+**读作**：通过重复计算构建一个字典。
 
-**Shape/return**: 一本字典。
+**Shape/返回值**：一个字典。
 
-Used for. 比较学习率。
+**用途**：比较不同的 learning rate。
 
-## 列表理解
+## 列表推导式
 
 `[f(x) for x in values]`
 
-Read as. 通过对每个项目应用相同的表达式来构建列表。
+**读作**：对每一项应用同一个表达式，构建一个列表。
 
-**Shape/return**: 一个列表。
+**Shape/返回值**：一个列表。
 
-Used for. 紧凑的重复计算。
+**用途**：简洁地重复计算。
 
-例如，`[A[:, j] for j in pivots]` 在列表中收集选定的 SymPy  columns 。请参阅[SymPy 符号计算](app-computation-11.md#appcomp-sympy)中的工作示例和等效的`for`/`append`循环。
+例如，`[A[:, j] for j in pivots]` 把选中的 SymPy columns 收集到一个列表中。完整的例子以及等价的 `for`/`append` 循环，见 [SymPy 符号计算](app-computation-11.md#appcomp-sympy)。
 
-实验室还使用列表推导式 `zip`、`dict`、`len`、`round`、`print` 和 `assert`。这些是普通的 Python 模式。课程重点仍然是计算的数学意义。
-
+lab 中还会用到 `zip`、`dict`、`len`、`round`、`print` 和 `assert`。这些都是普通的 Python 写法，课程的重点仍然是计算的数学含义。

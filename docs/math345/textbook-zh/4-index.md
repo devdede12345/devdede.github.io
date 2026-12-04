@@ -97,7 +97,7 @@ orthogonality 将几何转化为计算。本章用 projection 实现 best approx
 - U4-LO7：解读 projection 与 least squares 代码，包括回归、QR 方法以及 `A.T @ r` 等检查，并说明输出能够和不能证明什么。
 
 
-**计算技能**：计算 dot product 并判断 orthogonality；进行 normalization 和 Gram–Schmidt；求 projection、解释 residual；推导和求解 normal equations；构造 regression 的 design matrix；检查 $A^T\mathbf{r}\approx \mathbf{0}$；以及通过 QR 求 least-squares solution。
+**计算技能**：计算 dot product 并判断 orthogonality；进行 normalization 和 Gram–Schmidt；求 projection、解释 residual；推导和求解 normal equations；用 least squares 拟合直线；由固定的 features 构造 design matrix；检查 $A^T\mathbf{r}\approx \mathbf{0}$；以及通过 QR 求 least-squares solution。
 
 
 
