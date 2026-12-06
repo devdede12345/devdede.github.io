@@ -25,7 +25,6 @@ theme:
   features:
     - navigation.tabs
     - navigation.tabs.sticky
-    - navigation.sections
     - navigation.indexes
     - navigation.top
     - navigation.footer
@@ -78,37 +77,38 @@ nav:
           - Markdown 写作: notes/markdown.md
   - CS300:
       - 课程概览: cs300/index.md
-      - 数组与对象:
-          - "01 课程导览与数组容量": cs300/lectures/lec01-welcome.md
-          - "02 数组、引用与测试": cs300/lectures/lec02-arrays.md
-          - "03 使用对象与包装类": cs300/lectures/lec03-using-objects.md
-          - "04 对象内存与拷贝": cs300/lectures/lec04-object-memory.md
-      - 异常处理:
-          - "05 异常与栈轨迹": cs300/lectures/lec05-exceptions.md
-          - "06 捕获异常与控制流": cs300/lectures/lec06-handlingexceptions.md
-          - "07 抛出异常与资源管理": cs300/lectures/lec07-throwingexceptions.md
-      - 类、封装与继承:
-          - "08 定义类与构造器": cs300/lectures/lec08-definingclasses.md
-          - "09 封装与防御性拷贝": cs300/lectures/lec09-encapsulation.md
-          - "10 类的设计与静态成员": cs300/lectures/lec10-designingclasses.md
-          - "11 继承与父类构造器": cs300/lectures/lec11-inheritance1.md
-          - "12 方法重写与内容相等": cs300/lectures/lec12-inheritance2.md
-          - "13 多态与抽象类": cs300/lectures/lec13-inheritance3.md
-      - 接口与泛型:
-          - "14 接口与 Comparable": cs300/lectures/lec14-interfaces.md
-          - "15 泛型方法与类型边界": cs300/lectures/lec15-genericmethods.md
-          - "16 泛型类与抽象数据类型": cs300/lectures/lec16-genericclasses.md
-      - 复杂度分析:
-          - "17 复杂度与增长阶": cs300/lectures/lec17-complexity.md
-          - "18 算法分析与隐藏成本": cs300/lectures/lec18-algorithmanalysis.md
-          - "19 最坏情况与渐近记号": cs300/lectures/lec19-worstcase.md
-          - "zyBooks 7：复杂度分析补充": cs300/complexity/zybooks7.md
-      - 递归:
-          - "20 递归与基本情况": cs300/lectures/lec20-recursion.md
-          - "21 递归追踪与成本分析": cs300/lectures/lec21-tracingrecursion.md
-          - "zyBooks 8：递归设计与调用栈": cs300/recursion/foundations.md
-          - "zyBooks 8：回溯与全排列": cs300/recursion/backtracking.md
-          - "zyBooks 8：递归树与二分查找": cs300/recursion/analysis.md
+      - 前置知识:
+          - 数组与对象:
+              - "01 课程导览与数组容量": cs300/lectures/lec01-welcome.md
+              - "02 数组、引用与测试": cs300/lectures/lec02-arrays.md
+              - "03 使用对象与包装类": cs300/lectures/lec03-using-objects.md
+              - "04 对象内存与拷贝": cs300/lectures/lec04-object-memory.md
+          - 异常处理:
+              - "05 异常与栈轨迹": cs300/lectures/lec05-exceptions.md
+              - "06 捕获异常与控制流": cs300/lectures/lec06-handlingexceptions.md
+              - "07 抛出异常与资源管理": cs300/lectures/lec07-throwingexceptions.md
+          - 类、封装与继承:
+              - "08 定义类与构造器": cs300/lectures/lec08-definingclasses.md
+              - "09 封装与防御性拷贝": cs300/lectures/lec09-encapsulation.md
+              - "10 类的设计与静态成员": cs300/lectures/lec10-designingclasses.md
+              - "11 继承与父类构造器": cs300/lectures/lec11-inheritance1.md
+              - "12 方法重写与内容相等": cs300/lectures/lec12-inheritance2.md
+              - "13 多态与抽象类": cs300/lectures/lec13-inheritance3.md
+          - 接口与泛型:
+              - "14 接口与 Comparable": cs300/lectures/lec14-interfaces.md
+              - "15 泛型方法与类型边界": cs300/lectures/lec15-genericmethods.md
+              - "16 泛型类与抽象数据类型": cs300/lectures/lec16-genericclasses.md
+          - 复杂度分析:
+              - "17 复杂度与增长阶": cs300/lectures/lec17-complexity.md
+              - "18 算法分析与隐藏成本": cs300/lectures/lec18-algorithmanalysis.md
+              - "19 最坏情况与渐近记号": cs300/lectures/lec19-worstcase.md
+              - "zyBooks 7：复杂度分析补充": cs300/complexity/zybooks7.md
+          - 递归:
+              - "20 递归与基本情况": cs300/lectures/lec20-recursion.md
+              - "21 递归追踪与成本分析": cs300/lectures/lec21-tracingrecursion.md
+              - "zyBooks 8：递归设计与调用栈": cs300/recursion/foundations.md
+              - "zyBooks 8：回溯与全排列": cs300/recursion/backtracking.md
+              - "zyBooks 8：递归树与二分查找": cs300/recursion/analysis.md
       - 排序算法:
           - 学习路线与复杂度速查: cs300/sorting/index.md
           - 选择、插入与冒泡: cs300/sorting/basic.md
@@ -116,6 +116,24 @@ nav:
           - 快速排序: cs300/sorting/quick.md
           - 堆排序: cs300/sorting/heap.md
           - 桶排序: cs300/sorting/bucket.md
+      - 列表:
+          - 学习路线与操作速查: cs300/lists/index.md
+          - Java 中的 ArrayList 与 LinkedList: cs300/lists/java-lists.md
+          - 基于数组的列表: cs300/lists/array-based.md
+          - 单向链表: cs300/lists/singly-linked.md
+          - 双向链表: cs300/lists/doubly-linked.md
+          - 哑节点、递归与循环链表: cs300/lists/more-linked.md
+      - 栈与队列:
+          - 栈: cs300/stacks-queues/stack.md
+          - 队列: cs300/stacks-queues/queue.md
+      - 树与二叉搜索树:
+          - 学习路线: cs300/trees/index.md
+          - 树的应用与二叉树: cs300/trees/binary-trees.md
+          - BST：查找、插入与高度: cs300/trees/bst.md
+          - BST：删除、遍历与递归: cs300/trees/bst-remove-traversal.md
+          - Trie（前缀树）: cs300/trees/trie.md
+      - 堆与优先队列:
+          - 堆与优先队列: cs300/heaps/heap-pq.md
   - MATH345:
       - 课程笔记: math345/index.md
       - Cheatsheet: math345/cheatsheet.md
