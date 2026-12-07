@@ -60,6 +60,8 @@ markdown_extensions:
       custom_checkbox: true
 extra_javascript:
   - javascripts/comments.js
+  - javascripts/home.js
+  - javascripts/diary.js
   - javascripts/mathjax.js
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
 extra_css:
@@ -70,6 +72,7 @@ nav:
       - 阅读指南: guide.md
   - 文章:
       - blog/index.md
+      - 日记: diary/index.md
   - 知识库:
       - notes/index.md
       - 开发工具:
