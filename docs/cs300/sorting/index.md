@@ -1,6 +1,6 @@
 # 排序算法：学习路线与复杂度速查
 
-根据你提供的 `9.pdf`（48 页，zyBooks §9.1–9.8）整理。这里按算法重新组织为中文复习讲义，配合 [复杂度](../complexity/zybooks7.md) 与 [递归](../recursion/analysis.md) 阅读。各页 Java 示例为重新编写；明确说明与资料不同的实现选择。
+配合 [复杂度](../complexity/zybooks7.md) 与 [递归](../recursion/analysis.md) 阅读。
 
 ## 学习路线
 

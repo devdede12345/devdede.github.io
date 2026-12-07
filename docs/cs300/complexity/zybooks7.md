@@ -1,6 +1,6 @@
 # zyBooks 7：复杂度分析补充
 
-根据你提供的 `7.pdf`（28 页），对应 §7.1–7.4 整理。与 [Lecture 17](../lectures/lec17-complexity.md)、[Lecture 18](../lectures/lec18-algorithmanalysis.md)、[Lecture 19](../lectures/lec19-worstcase.md) 配合阅读。这里是按知识点改写的复习讲义，Java 示例为重新编写。
+与 [Lecture 17](../lectures/lec17-complexity.md)、[Lecture 18](../lectures/lec18-algorithmanalysis.md)、[Lecture 19](../lectures/lec19-worstcase.md) 配合阅读。
 
 ## 1. 先确定分析对象
 

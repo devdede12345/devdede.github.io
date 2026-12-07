@@ -4,10 +4,6 @@
 
 [查看原课件（21 页）](../slides/lec14-interfaces.pdf) · [从重点页开始](../slides/lec14-interfaces.pdf#page=2) · [返回课程目录](../index.md)
 
-!!! note "阅读说明"
-
-    根据 Cole Nelson 的 CS300 Programming II（Fall 2026）课件整理，重点对应 PDF 第 2–19 页。本文是中文复习笔记，不是逐页译文。除明确标注转录的代码外，示例为便于讲解重新编写，各页版本可以独立阅读；Canvas 配套源码未包含在当前资料中。
-
 ## 本讲主线
 
 继承用来表达类型家族，接口用来表达共同能力。Track 与 Playlist 不一定互为父子类，但都可以承诺“可以播放”。

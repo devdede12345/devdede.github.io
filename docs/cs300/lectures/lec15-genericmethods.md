@@ -4,10 +4,6 @@
 
 [查看原课件（20 页）](../slides/lec15-genericmethods.pdf) · [从重点页开始](../slides/lec15-genericmethods.pdf#page=2) · [返回课程目录](../index.md)
 
-!!! note "阅读说明"
-
-    根据 Cole Nelson 的 CS300 Programming II（Fall 2026）课件整理，重点对应 PDF 第 2–19 页。本文是中文复习笔记，不是逐页译文。除明确标注转录的代码外，示例为便于讲解重新编写，各页版本可以独立阅读；Canvas 配套源码未包含在当前资料中。
-
 ## 本讲主线
 
 泛型方法把“相同算法、不同元素类型”的代码写一次，同时保留编译器的类型检查。先区分类型参数，再理解类型边界。

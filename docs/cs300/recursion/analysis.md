@@ -1,6 +1,6 @@
 # zyBooks 8：递推关系、递归树与二分查找
 
-根据 `8.pdf` 的 §8.10–8.13（PDF 第 44–74 页）整理。衔接 [复杂度补充](../complexity/zybooks7.md) 和 [Lecture 21](../lectures/lec21-tracingrecursion.md)。Java 示例为重新编写。
+衔接 [复杂度补充](../complexity/zybooks7.md) 和 [Lecture 21](../lectures/lec21-tracingrecursion.md)。
 
 ## 1. 递推关系怎么写
 

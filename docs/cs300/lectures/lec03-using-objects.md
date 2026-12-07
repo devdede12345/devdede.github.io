@@ -4,10 +4,6 @@
 
 [查看原课件（29 页）](../slides/lec03-using-objects.pdf) · [从重点页开始](../slides/lec03-using-objects.pdf#page=3) · [返回课程目录](../index.md)
 
-!!! note "阅读说明"
-
-    根据 Cole Nelson 的 CS300 Programming II（Fall 2026）课件整理，重点对应 PDF 第 3–26 页。本文是中文复习笔记，不是逐页译文。除明确标注转录的代码外，示例为便于讲解重新编写，各页版本可以独立阅读；Canvas 配套源码未包含在当前资料中。
-
 ## 本讲主线
 
 对象把状态（State）和行为（Behavior）放在一起。使用对象时，先看构造器和方法签名，确定它们属于类还是某个实例。

@@ -4,10 +4,6 @@
 
 [查看原课件（21 页）](../slides/lec04-object-memory.pdf) · [从重点页开始](../slides/lec04-object-memory.pdf#page=3) · [返回课程目录](../index.md)
 
-!!! note "阅读说明"
-
-    根据 Cole Nelson 的 CS300 Programming II（Fall 2026）课件整理，重点对应 PDF 第 3–20 页。本文是中文复习笔记，不是逐页译文。除明确标注转录的代码外，示例为便于讲解重新编写，各页版本可以独立阅读；Canvas 配套源码未包含在当前资料中。
-
 ## 本讲主线
 
 跟踪“变量在哪里、对象在哪里、哪些引用仍可到达对象”，再区分别名、浅拷贝与深拷贝。最后引入 `ArrayList` 和回调。

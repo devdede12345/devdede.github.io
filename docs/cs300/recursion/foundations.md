@@ -1,6 +1,6 @@
 # zyBooks 8：递归设计与调用栈
 
-根据 `8.pdf` 的 §8.1–8.7、8.9（PDF 第 1–27、39–44 页）整理。先读 [Lecture 20](../lectures/lec20-recursion.md)，再结合 [Lecture 21](../lectures/lec21-tracingrecursion.md) 追踪输出。以下 Java 方法为重新编写，可放在类中使用；参数非 null，除非另作说明。
+先读 [Lecture 20](../lectures/lec20-recursion.md)，再结合 [Lecture 21](../lectures/lec21-tracingrecursion.md) 追踪输出。
 
 ## 1. 递归是在表达什么
 

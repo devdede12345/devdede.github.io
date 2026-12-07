@@ -4,10 +4,6 @@
 
 [查看原课件（26 页）](../slides/lec08-definingclasses.pdf) · [从重点页开始](../slides/lec08-definingclasses.pdf#page=3) · [返回课程目录](../index.md)
 
-!!! note "阅读说明"
-
-    根据 Cole Nelson 的 CS300 Programming II（Fall 2026）课件整理，重点对应 PDF 第 3–23 页。本文是中文复习笔记，不是逐页译文。除明确标注转录的代码外，示例为便于讲解重新编写，各页版本可以独立阅读；Canvas 配套源码未包含在当前资料中。
-
 ## 本讲主线
 
 把之前分散在并行数组中的书本信息，组织成一个对象；通过字段、构造器和实例方法，保证每个新对象都有明确的初始状态。

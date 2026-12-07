@@ -4,10 +4,6 @@
 
 [查看原课件（19 页）](../slides/lec09-encapsulation.pdf) · [从重点页开始](../slides/lec09-encapsulation.pdf#page=3) · [返回课程目录](../index.md)
 
-!!! note "阅读说明"
-
-    根据 Cole Nelson 的 CS300 Programming II（Fall 2026）课件整理，重点对应 PDF 第 3–16 页。本文是中文复习笔记，不是逐页译文。除明确标注转录的代码外，示例为便于讲解重新编写，各页版本可以独立阅读；Canvas 配套源码未包含在当前资料中。
-
 ## 本讲主线
 
 封装不是“把字段改成 private”就结束，还需要控制读写路径、验证输入，并避免把内部可变对象直接泄露给调用者。

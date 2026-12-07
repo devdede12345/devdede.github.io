@@ -4,10 +4,6 @@
 
 [查看原课件（14 页）](../slides/lec06-handlingexceptions.pdf) · [从重点页开始](../slides/lec06-handlingexceptions.pdf#page=6) · [返回课程目录](../index.md)
 
-!!! note "阅读说明"
-
-    根据 Cole Nelson 的 CS300 Programming II（Fall 2026）课件整理，重点对应 PDF 第 6–12 页。本文是中文复习笔记，不是逐页译文。除明确标注转录的代码外，示例为便于讲解重新编写，各页版本可以独立阅读；Canvas 配套源码未包含在当前资料中。
-
 ## 本讲主线
 
 课件以输入处理练习为主：决定在哪一层处理异常、按正确顺序安排 catch，并跟踪 try、catch 和 finally 的执行。

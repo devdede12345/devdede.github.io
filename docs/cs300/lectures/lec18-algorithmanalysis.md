@@ -4,10 +4,6 @@
 
 [查看原课件（19 页）](../slides/lec18-algorithmanalysis.pdf) · [从重点页开始](../slides/lec18-algorithmanalysis.pdf#page=2) · [返回课程目录](../index.md)
 
-!!! note "阅读说明"
-
-    根据 Cole Nelson 的 CS300 Programming II（Fall 2026）课件整理，重点对应 PDF 第 2–18 页。本文是中文复习笔记，不是逐页译文。除明确标注转录的代码外，示例为便于讲解重新编写，各页版本可以独立阅读；Canvas 配套源码未包含在当前资料中。
-
 ## 本讲主线
 
 不仅数可见的循环，也要数方法调用内部隐藏的工作；顺序执行的成本相加，重复调用或嵌套执行的成本按实际次数累计。

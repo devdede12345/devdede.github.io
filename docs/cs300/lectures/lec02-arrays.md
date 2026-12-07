@@ -4,10 +4,6 @@
 
 [查看原课件（17 页）](../slides/lec02-arrays.pdf) · [从重点页开始](../slides/lec02-arrays.pdf#page=4) · [返回课程目录](../index.md)
 
-!!! note "阅读说明"
-
-    根据 Cole Nelson 的 CS300 Programming II（Fall 2026）课件整理，重点对应 PDF 第 4–15 页。本文是中文复习笔记，不是逐页译文。除明确标注转录的代码外，示例为便于讲解重新编写，各页版本可以独立阅读；Canvas 配套源码未包含在当前资料中。
-
 ## 本讲主线
 
 在理解 Perfect-size 与 Oversize 的基础上，追踪数组引用，维护有效数据区间，并把数组操作写成可测试的方法。
