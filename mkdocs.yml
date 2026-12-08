@@ -248,6 +248,15 @@ nav:
               - "参与作者": math345/textbook-zh/front-authors.md
               - "来源与许可": math345/textbook-zh/front-sources.md
               - "版权与许可": math345/textbook-zh/front-license.md
+  - DCS:
+      - 概览: dcs/index.md
+      - F/A-18C:
+          - dcs/f18/index.md
+          - 航母作业:
+              - 相关系统: dcs/f18/carrier-systems.md
+              - 甲板作业与弹射起飞: dcs/f18/carrier-launch.md
+              - 航母回收（降落）: dcs/f18/carrier-landing.md
+              - 甲板手势信号: dcs/f18/deck-signals.md
   - LeetCode:
       - 刷题笔记: leetcode/index.md
       - 7. Reverse Integer: leetcode/7_reverseInteger.md
