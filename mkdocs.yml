@@ -257,6 +257,10 @@ nav:
               - 甲板作业与弹射起飞: dcs/f18/carrier-launch.md
               - 航母回收（降落）: dcs/f18/carrier-landing.md
               - 甲板手势信号: dcs/f18/deck-signals.md
+          - 电子战与态势感知:
+              - 雷达告警（ALR-67）: dcs/f18/rwr.md
+              - 诱饵弹与干扰机: dcs/f18/countermeasures.md
+              - SA 页面: dcs/f18/sa-page.md
   - LeetCode:
       - 刷题笔记: leetcode/index.md
       - 7. Reverse Integer: leetcode/7_reverseInteger.md
